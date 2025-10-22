@@ -1,41 +1,39 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "boat-mod",
 	"version": "${version}",
-	"name": "Example mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Boat Mod",
+	"description": "Boat mod that makes boats go faster",
 	"authors": [
-		"Me!"
+		"Voxany"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/VoxanyNet/boat-mod"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
-	"environment": "*",
+	"icon": "assets/boat-mod/icon.png",
+	"environment": "client",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.example.BoatMod"
 		],
 		"client": [
-			"com.example.ExampleModClient"
+			"com.example.BoatModClient"
 		]
 	},
 	"mixins": [
-		"modid.mixins.json",
+		"boat-mod.mixins.json",
 		{
-			"config": "modid.client.mixins.json",
+			"config": "boat-mod.client.mixins.json",
 			"environment": "client"
 		}
 	],
 	"depends": {
 		"fabricloader": ">=0.17.2",
-		"minecraft": "~1.21.10",
-		"java": ">=21",
-		"fabric-api": "*"
+		"minecraft": ">=1.21.10",
+		"java": ">=21"
 	},
 	"suggests": {
-		"another-mod": "*"
 	}
 }
